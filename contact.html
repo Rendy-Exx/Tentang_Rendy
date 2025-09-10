@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Contact Me</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="hobbies.html">Hobbies</a>
+      <a href="contact.html">Contact</a>
+      <a href="social.html">Social</a>
+    </nav>
+    <button class="toggle-btn" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Hubungi Saya</h2>
+      <form id="contactForm" action="mailto:emailkamu@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="nama" placeholder="Nama" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="pesan" rows="4" placeholder="Pesan" required></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Tambahkan script sebelum penutup body -->
+  <script src="script.js"></script>
+  <script>
+    const form = document.getElementById("contactForm");
+    form.addEventListener("submit", function(e) {
+      alert("Pesan sedang diproses... (cek aplikasi email kamu)");
+    });
+  </script>
+</body>
+</html>
